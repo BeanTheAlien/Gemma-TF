@@ -12,5 +12,9 @@ def cmd(cmd: str, *arg: str):
 processor = AutoProcessor.from_pretrained("google/gemma-4-12B")
 model = AutoModelForMultimodalLM.from_pretrained("google/gemma-4-12B", device_map="auto")
 
+binds = {
+    #
+}
+
 def main() -> None:
     print("Hello from gemma-tf!")
