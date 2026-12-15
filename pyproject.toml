@@ -1,7 +1,7 @@
 [project]
 name = "gemma-tf"
 version = "0.1.0"
-description = "Gemma 4 trained to play TF2"
+description = "Add your description here"
 readme = "README.md"
 authors = [
     { name = "BeanTheAlien", email = "ben.allen.goldstein@gmail.com" }
