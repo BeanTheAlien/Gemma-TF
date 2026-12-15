@@ -12,7 +12,7 @@ from PIL import Image
 from pydantic import BaseModel, Field
 
 # --- Configuration ---
-MODEL_NAME = "qwen3-vl:8b"  # Or "gemma4:12b"
+MODEL_NAME = "gemma4:12b"
 WINDOW_TITLE = "Team Fortress 2"
 CAPTURE_RES = (768, 432)  # Downscaled resolution for fast VLM token processing
 KILL_SWITCH_KEY = "f12"
