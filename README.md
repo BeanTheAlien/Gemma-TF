@@ -16,3 +16,24 @@ Broadcast key presses to tf.exe.
 Serve an AI model and communicate with it with structured JSON.
 ## keyboard
 Killswitch.
+
+# Launch
+Requires serving the AI over Ollama:
+```bat
+ollama serve
+```
+
+With the model pulled:
+```bat
+ollama pull gemma4:12b
+```
+
+With TF2 running with extra args:
+```bat
+-insecure -windowed -noborder -w 1280 -h 720
+```
+
+With this set in TF2:
+```
+m_rawinput 0
+```
